@@ -22,3 +22,18 @@ Settings → Pages → Deploy from branch → main → /root
 Tier 1 = clear and easy extraction.  
 Tier 2 = issues exist but key information is still readable.  
 Tier 3 = key information is missing, blocked, or not reliably readable.
+
+# Quality_Trainer
+
+Amber QA Tiering en_US
+
+## Live demo
+
+https://dacameragirl.github.io/image-quality-eval-trainer-pages/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
